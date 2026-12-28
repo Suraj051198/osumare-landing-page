@@ -1,5 +1,7 @@
 # Osumare Real Estate Landing Page
 
+**Live:** https://osumare-landing-page-teal.vercel.app
+
 A responsive landing page built with React and Vite, based on a Figma design.
 
 ## Setup

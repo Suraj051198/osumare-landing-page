@@ -36,12 +36,15 @@
 .button--outline {
   width: 217px;
   height: 44px;
-  background: transparent;
-  color: var(--color-primary-strong);
+  border-color: var(--color-heading);
+  background: var(--color-white);
+  color: var(--color-heading);
   font-size: 16px;
 }
 
 .button--outline:hover {
+  border-color: var(--color-heading);
+  background: var(--color-heading);
   color: var(--color-white);
 }
 

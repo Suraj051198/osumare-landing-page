@@ -4,7 +4,7 @@ import { hero } from '../data/content'
 import './Hero.css'
 
 export default function Hero() {
-  const { before, highlight, after } = hero.title
+  const { before, highlight, after, secondLine } = hero.title
 
   return (
     <section className="hero" id="home" aria-labelledby="hero-title">
@@ -21,6 +21,7 @@ export default function Hero() {
           {before}
           <strong>{highlight}</strong>
           {after}
+          <span>{secondLine}</span>
         </h1>
         <p>{hero.text}</p>
         <Button href="#contact" size="large">

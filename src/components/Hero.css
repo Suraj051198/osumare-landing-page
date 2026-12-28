@@ -48,3 +48,9 @@
 .hero__image {
   margin-top: 48px;
 }
+
+@media (min-width: 1025px) {
+  .hero h1 span {
+    display: block;
+  }
+}

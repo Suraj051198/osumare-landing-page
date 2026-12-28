@@ -2,7 +2,8 @@ export const hero = {
   title: {
     before: 'Elevate ',
     highlight: 'Real Estate Success',
-    after: " with Osumare's Digital Expertise",
+    after: ' with ',
+    secondLine: "Osumare's Digital Expertise",
   },
   text: 'Tailored Solutions for Thriving in the Digital Real Estate Landscape',
 }
