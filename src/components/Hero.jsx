@@ -30,9 +30,9 @@ export default function Hero() {
         <Illustration
           className="hero__image"
           name="hero-house"
-          width={1000}
-          height={700}
-          alt="House with a real estate signboard"
+          width={797}
+          height={539}
+          alt="House with a signboard that says We Need Marketing"
           eager
         />
       </div>

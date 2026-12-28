@@ -5,9 +5,9 @@ import './Mastery.css'
 
 const image = {
   name: 'mastery-arrow',
-  width: 505,
-  height: 480,
-  alt: 'Rising arrow showing real estate growth',
+  width: 508,
+  height: 342,
+  alt: 'Man pushing a large blue arrow upwards',
 }
 
 export default function Mastery() {

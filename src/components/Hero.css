@@ -49,7 +49,16 @@
   margin-top: 48px;
 }
 
+/* Desktop spacing keeps the next section at its Figma position. */
 @media (min-width: 1025px) {
+  .hero__content {
+    padding-top: 112px;
+  }
+
+  .hero__image {
+    margin-top: 96px;
+  }
+
   .hero h1 span {
     display: block;
   }

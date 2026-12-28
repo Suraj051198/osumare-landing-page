@@ -42,10 +42,9 @@ Images are in `src/assets` and are found by file name. To replace one, save the 
 
 | Images | Source |
 |---|---|
-| `hero-background` | Exported from Figma |
+| `hero-background`, `hero-house`, `mastery-arrow` | Exported from Figma |
 | `logo` | Osumare website |
 | `insights-expert`, `property-path-house`, `testimonial-photo`, `testimonial-avatar`, all `feature-*` and `expertise-*` files | Cropped from screenshots of the Figma design, so slightly softer than a direct export |
-| `hero-house`, `mastery-arrow` | Demo illustrations drawn for this project in the style of the design. They are not the original Figma artwork. |
 
 ## Responsive approach
 

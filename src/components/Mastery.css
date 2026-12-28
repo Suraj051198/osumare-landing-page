@@ -1,6 +1,7 @@
 /* Desktop spacing measured from the Figma design. */
 @media (min-width: 1025px) {
   .mastery {
-    padding-bottom: 139px;
+    --heading-space: 100px;
+    padding-block: 176px 190px;
   }
 }
