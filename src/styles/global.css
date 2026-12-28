@@ -1,0 +1,115 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: var(--navbar-height);
+}
+
+body {
+  margin: 0;
+  background: var(--color-white);
+  color: var(--color-text);
+  font: 400 var(--text-size) / var(--text-line) var(--font-body);
+}
+
+h1,
+h2,
+h3,
+p,
+ul,
+blockquote,
+figure,
+address {
+  margin: 0;
+  padding: 0;
+}
+
+h1,
+h2,
+h3 {
+  color: var(--color-heading);
+  font-family: var(--font-heading);
+}
+
+ul {
+  list-style: none;
+}
+
+address {
+  font-style: normal;
+}
+
+a {
+  color: inherit;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+:focus-visible {
+  outline: 3px solid var(--color-heading);
+  outline-offset: 3px;
+}
+
+main:focus {
+  outline: none;
+}
+
+.container {
+  width: min(100% - 2 * var(--side-margin), var(--content-width));
+  margin-inline: auto;
+}
+
+.section {
+  position: relative;
+  padding-block: var(--section-space);
+}
+
+.section--grey {
+  background: var(--color-grey-section);
+}
+
+/* Soft blue and pink glow used behind two sections. */
+.section--glow {
+  background:
+    radial-gradient(30% 50% at 0 50%, rgb(0 120 255 / 20%), transparent),
+    radial-gradient(30% 50% at 100% 50%, rgb(255 92 160 / 18%), transparent);
+}
+
+.skip-link {
+  position: fixed;
+  top: 8px;
+  left: 8px;
+  z-index: 20;
+  padding: 12px 20px;
+  border-radius: 8px;
+  background: var(--color-heading);
+  color: var(--color-white);
+  font-size: 16px;
+  line-height: 24px;
+  transform: translateY(-200%);
+}
+
+.skip-link:focus {
+  transform: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    transition: none !important;
+    animation: none !important;
+  }
+}

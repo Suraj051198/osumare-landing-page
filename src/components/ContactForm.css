@@ -1,0 +1,109 @@
+.contact__form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: 904px;
+  min-height: 424px;
+  margin-inline: auto;
+  padding: 32px 56px;
+  border-radius: 16px;
+  background: var(--color-white);
+  box-shadow: var(--shadow-card);
+}
+
+.contact__fields {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: repeat(3, auto);
+  gap: 20px 32px;
+  width: 100%;
+  margin-bottom: 32px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.field--message {
+  grid-area: 1 / 2 / 4 / 3;
+}
+
+.field label {
+  color: var(--color-heading);
+  font: 600 16px / 24px var(--font-card-text);
+}
+
+.field input,
+.field textarea {
+  width: 100%;
+  height: 44px;
+  padding: 9px 12px;
+  border: 1px solid var(--color-input-border);
+  border-radius: 4px;
+  background: var(--color-input);
+  color: var(--color-text);
+  font: 400 16px / 24px var(--font-card-text);
+}
+
+.field textarea {
+  flex: 1;
+  min-height: 140px;
+  resize: vertical;
+}
+
+.field ::placeholder {
+  color: #666666;
+  opacity: 1;
+}
+
+.field [aria-invalid='true'] {
+  border-color: var(--color-error);
+}
+
+.field__error {
+  color: var(--color-error);
+  font-size: 14px;
+  line-height: 20px;
+}
+
+.contact__status {
+  color: var(--color-success);
+  font-size: 16px;
+  line-height: 24px;
+  text-align: center;
+}
+
+.contact__status:not(:empty) {
+  margin-top: 16px;
+}
+
+@media (max-width: 768px) {
+  .contact__form {
+    padding: 32px;
+  }
+
+  .contact__fields {
+    grid-template-columns: 1fr;
+    grid-template-rows: none;
+  }
+
+  .field--message {
+    grid-area: auto;
+  }
+}
+
+@media (max-width: 480px) {
+  .contact__form {
+    padding: 24px 16px;
+  }
+}
+
+/* Desktop spacing taken from the section positions in Figma. */
+@media (min-width: 1025px) {
+  .contact {
+    margin-top: 95px;
+    padding-block: 143px;
+  }
+}

@@ -1,0 +1,39 @@
+.text-with-image {
+  display: grid;
+  grid-template-columns: 505fr 695fr;
+  align-items: center;
+  gap: 80px;
+}
+
+.text-with-image h3 {
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 36px;
+}
+
+.text-with-image p {
+  margin: 16px 0 32px;
+}
+
+@media (max-width: 1024px) {
+  .text-with-image {
+    gap: 40px;
+  }
+}
+
+@media (max-width: 768px) {
+  .text-with-image {
+    grid-template-columns: 1fr;
+  }
+
+  .text-with-image .illustration {
+    margin-inline: auto;
+  }
+}
+
+@media (max-width: 480px) {
+  .text-with-image h3 {
+    font-size: 20px;
+    line-height: 30px;
+  }
+}

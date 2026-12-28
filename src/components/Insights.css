@@ -1,0 +1,97 @@
+/* The middle 98px column is where the cards overlap the panel. */
+.insights__layout {
+  display: grid;
+  grid-template-columns: 487fr 98fr 695fr;
+  align-items: center;
+}
+
+.insights__panel {
+  grid-area: 1 / 2 / 2 / 4;
+  display: grid;
+  grid-template-columns: 98fr 695fr;
+  align-items: center;
+  min-height: 760px;
+  border-radius: 24px;
+  background: var(--color-grey-section);
+}
+
+.insights__panel .illustration {
+  grid-column: 2;
+  justify-self: center;
+  width: calc(100% - 48px);
+}
+
+.insights__cards {
+  grid-area: 1 / 1 / 2 / 3;
+  display: grid;
+  gap: 18px;
+}
+
+.insight-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 12px;
+  min-height: 151px;
+  padding: 24px 32px;
+  border-radius: 16px;
+  background: var(--color-white);
+  box-shadow: var(--shadow-card);
+}
+
+.insight-card h3 {
+  font: 600 24px / 31px var(--font-card-title);
+}
+
+.insight-card p {
+  font: 400 16px / 24px var(--font-card-text);
+  letter-spacing: -0.02em;
+}
+
+@media (max-width: 1024px) {
+  .insights__panel {
+    min-height: 700px;
+  }
+}
+
+@media (max-width: 768px) {
+  .insights__layout,
+  .insights__panel {
+    display: block;
+  }
+
+  .insights__panel {
+    min-height: 0;
+    margin-bottom: 24px;
+    padding: 32px;
+  }
+
+  .insights__panel .illustration {
+    width: 100%;
+    max-width: 400px;
+    margin-inline: auto;
+  }
+
+  .insight-card {
+    min-height: 0;
+  }
+}
+
+@media (max-width: 480px) {
+  .insights__panel,
+  .insight-card {
+    padding: 20px;
+  }
+
+  .insight-card h3 {
+    font-size: 20px;
+    line-height: 28px;
+  }
+}
+
+/* Desktop spacing taken from the section positions in Figma. */
+@media (min-width: 1025px) {
+  .insights {
+    padding-top: 156px;
+  }
+}

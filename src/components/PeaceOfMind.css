@@ -1,0 +1,19 @@
+.peace {
+  text-align: center;
+}
+
+.peace .section-heading {
+  margin-bottom: 40px;
+}
+
+.peace .section-heading p {
+  margin-top: 24px;
+}
+
+/* Desktop spacing taken from the section positions in Figma. */
+@media (min-width: 1025px) {
+  .peace {
+    margin-top: 40px;
+    padding-block: 162px 138px;
+  }
+}

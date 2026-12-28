@@ -1,0 +1,70 @@
+:root {
+  --color-primary: #0078ff;
+  /* Darker blue: white text on it passes the 4.5:1 contrast ratio. */
+  --color-primary-strong: #006feb;
+  --color-primary-hover: #005cc4;
+  --color-heading: #000c1a;
+  --color-text: #333333;
+  --color-white: #ffffff;
+  --color-input: #fcfcfc;
+  --color-input-border: #767676;
+  --color-grey-section: #f8f8f8;
+  --color-grey-circle: #f1f1f1;
+  --color-placeholder: #d9d9d9;
+  --color-error: #c62828;
+  --color-success: #1b6e2c;
+
+  --font-heading: 'Montserrat', sans-serif;
+  --font-body: 'Open Sans', sans-serif;
+  --font-card-title: 'Poppins', sans-serif;
+  --font-card-text: 'Inter', sans-serif;
+
+  --navbar-height: 108px;
+  --content-width: 1280px;
+  --side-margin: clamp(16px, 5.56vw, 80px);
+  --section-space: 96px;
+  --heading-space: 64px;
+  --text-size: 24px;
+  --text-line: 36px;
+  --h1-size: 48px;
+  --h1-line: 72px;
+  --h2-size: 32px;
+  --h2-line: 48px;
+
+  --shadow-card: 0 4px 24px rgb(0 12 26 / 8%);
+}
+
+@media (max-width: 1024px) {
+  :root {
+    --navbar-height: 88px;
+    --section-space: 72px;
+    --heading-space: 48px;
+    --text-size: 20px;
+    --text-line: 32px;
+    --h1-size: 40px;
+    --h1-line: 56px;
+    --h2-size: 28px;
+    --h2-line: 40px;
+  }
+}
+
+@media (max-width: 768px) {
+  :root {
+    --navbar-height: 76px;
+    --section-space: 56px;
+    --heading-space: 32px;
+    --text-size: 18px;
+    --text-line: 28px;
+  }
+}
+
+@media (max-width: 480px) {
+  :root {
+    --text-size: 16px;
+    --text-line: 26px;
+    --h1-size: 30px;
+    --h1-line: 42px;
+    --h2-size: 24px;
+    --h2-line: 34px;
+  }
+}

@@ -1,0 +1,40 @@
+import Button from './Button'
+import Illustration from './Illustration'
+import { hero } from '../data/content'
+import './Hero.css'
+
+export default function Hero() {
+  const { before, highlight, after } = hero.title
+
+  return (
+    <section className="hero" id="home" aria-labelledby="hero-title">
+      <Illustration
+        className="hero__background"
+        name="hero-background"
+        width={1440}
+        height={1215}
+        alt=""
+        eager
+      />
+      <div className="container hero__content">
+        <h1 id="hero-title">
+          {before}
+          <strong>{highlight}</strong>
+          {after}
+        </h1>
+        <p>{hero.text}</p>
+        <Button href="#contact" size="large">
+          Get started
+        </Button>
+        <Illustration
+          className="hero__image"
+          name="hero-house"
+          width={1000}
+          height={803}
+          alt="House with a real estate signboard"
+          eager
+        />
+      </div>
+    </section>
+  )
+}

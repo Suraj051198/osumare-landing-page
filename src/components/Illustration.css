@@ -1,0 +1,11 @@
+.illustration {
+  display: block;
+  width: 100%;
+  max-width: var(--image-width);
+  height: auto;
+  object-fit: contain;
+}
+
+.illustration--missing {
+  background: var(--color-placeholder);
+}

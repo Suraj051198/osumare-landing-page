@@ -1,0 +1,110 @@
+.footer {
+  padding-top: 95px;
+}
+
+.footer__card {
+  display: grid;
+  grid-template-columns: 1.5fr 1.3fr 0.7fr;
+  gap: 64px 80px;
+  padding: 80px;
+  border-radius: 48px;
+  background: linear-gradient(135deg, #e9f3ff, #c9e2ff);
+  font-size: 16px;
+  line-height: 28px;
+}
+
+.footer__about p {
+  margin-top: 24px;
+}
+
+.footer__contact {
+  display: grid;
+  align-content: start;
+  justify-items: start;
+  gap: 16px;
+}
+
+.footer__menu {
+  display: grid;
+  gap: 16px;
+}
+
+.footer__menu a,
+.footer__contact a {
+  color: var(--color-heading);
+  font: 500 16px / 24px var(--font-heading);
+  text-decoration: none;
+}
+
+.footer__menu a[href]:hover,
+.footer__contact a:hover {
+  text-decoration: underline;
+}
+
+.footer__social {
+  display: flex;
+  flex-wrap: wrap;
+  grid-column: 1 / -1;
+  gap: 16px;
+}
+
+.footer__social a {
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: var(--color-white);
+  color: var(--color-primary);
+  font-size: 20px;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+.footer__social a:hover {
+  background: var(--color-primary);
+  color: var(--color-white);
+}
+
+.footer__copyright {
+  padding-block: 32px;
+  font-size: 16px;
+  line-height: 24px;
+  text-align: center;
+}
+
+@media (max-width: 1024px) {
+  .footer {
+    padding-top: var(--section-space);
+  }
+
+  .footer__card {
+    gap: 40px;
+    padding: 48px;
+    border-radius: 32px;
+  }
+}
+
+@media (max-width: 768px) {
+  .footer__card {
+    grid-template-columns: 1fr;
+    gap: 32px;
+    padding: 32px 24px;
+    border-radius: 24px;
+  }
+
+  .footer__menu {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Desktop spacing taken from the section positions in Figma. */
+@media (min-width: 1025px) {
+  .footer__card {
+    row-gap: 96px;
+    padding-block: 104px;
+  }
+
+  .footer__copyright {
+    padding-block: 64px;
+  }
+}

@@ -1,0 +1,19 @@
+.section-heading {
+  max-width: 900px;
+  margin: 0 auto var(--heading-space);
+  text-align: center;
+}
+
+.section-heading h2 {
+  font-size: var(--h2-size);
+  font-weight: 700;
+  line-height: var(--h2-line);
+}
+
+.section-heading .section-heading__title--extra-bold {
+  font-weight: 800;
+}
+
+.section-heading p {
+  margin-top: 8px;
+}

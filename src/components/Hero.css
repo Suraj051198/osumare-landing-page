@@ -1,0 +1,55 @@
+.hero {
+  position: relative;
+  margin-top: var(--navbar-height);
+  overflow: hidden;
+}
+
+.hero::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at 100% 40%, rgb(0 120 255 / 20%), transparent 40%);
+}
+
+.hero .hero__background {
+  position: absolute;
+  inset: 0;
+  max-width: none;
+  height: 100%;
+  object-fit: cover;
+}
+
+.hero__background.illustration--missing {
+  background: #f1f1f1;
+}
+
+.hero__content {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: calc(var(--section-space) - 16px);
+  text-align: center;
+}
+
+.hero h1 {
+  max-width: 960px;
+  font-size: var(--h1-size);
+  font-weight: 500;
+  line-height: var(--h1-line);
+  text-wrap: balance;
+}
+
+.hero h1 strong {
+  color: var(--color-primary);
+  font-weight: 700;
+}
+
+.hero p {
+  margin: 16px 0 32px;
+}
+
+.hero__image {
+  margin-top: 48px;
+}
