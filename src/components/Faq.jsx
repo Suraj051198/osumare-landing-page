@@ -8,7 +8,7 @@ export default function Faq() {
   const [openIndex, setOpenIndex] = useState(2)
 
   return (
-    <section className="section section--grey faq-section" aria-labelledby="faq-title">
+    <section className="section faq-section" aria-labelledby="faq-title">
       <div className="container">
         <SectionHeading id="faq-title" title={faq.title} subtitle={faq.subtitle} />
         <div className="faq">

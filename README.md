@@ -25,7 +25,6 @@ Open the address shown in the terminal, usually http://localhost:5173.
 ## Folder structure
 
 ```text
-design/              Exported Figma frame (reference only)
 src/
   assets/            Images
   components/        One component and one CSS file per section or shared part
@@ -37,22 +36,14 @@ src/
 
 ## Images
 
-The illustrations have not been exported from Figma yet. Each missing image is shown as a grey box of a fixed size. To add one, save it in `src/assets` under the name below. No code change is needed.
+Images are in `src/assets` and are found by file name. To replace one, save the new file under the same name (WebP, PNG, JPG or SVG) and delete the old file. No code change is needed. If a file is missing, a grey box is shown in its place.
 
-WebP is preferred; PNG, JPG and SVG also work. Sizes are the display size, so export photos and illustrations at twice this size for sharp results. Sizes marked * are estimates. An image with other proportions is fitted inside its box, so update `width` and `height` in the component to remove the empty space.
-
-| File name | Display size | Used in |
-|---|---|---|
-| `logo` | 180 x 52 * | Navbar, Footer |
-| `hero-background` | 1440 x 1215 * | Hero |
-| `hero-house` | 1000 x 803 * | Hero |
-| `mastery-arrow` | 505 x 524 * | Mastery |
-| `insights-expert` | 560 x 560 * | Insights |
-| `property-path-house` | 505 x 390 * | PropertyPath |
-| `feature-cta-optimization`, `feature-landing-page`, `feature-social-proof`, `feature-mobile-friendly` | 96 x 96 * | FeatureGrid 1 |
-| `expertise-ctas`, `expertise-landing-pages`, `expertise-social-proof`, `expertise-mobile-first` | 96 x 96 * | FeatureGrid 2 |
-| `testimonial-photo` | 600 x 465 | Testimonials |
-| `testimonial-avatar` | 72 x 72 * | Testimonials |
+| Images | Source |
+|---|---|
+| `hero-background` | Exported from Figma |
+| `logo` | Osumare website |
+| `insights-expert`, `property-path-house`, `testimonial-photo`, `testimonial-avatar`, all `feature-*` and `expertise-*` files | Cropped from screenshots of the Figma design, so slightly softer than a direct export |
+| `hero-house`, `mastery-arrow` | Demo illustrations drawn for this project in the style of the design. They are not the original Figma artwork. |
 
 ## Responsive approach
 
@@ -80,7 +71,7 @@ Font sizes and spacing are CSS variables, so most breakpoint changes are in `src
 - Labelled form fields, with errors linked by `aria-describedby` and focus moved to the first invalid field
 - FAQ built with buttons that use `aria-expanded` and `aria-controls`
 - Visible focus styles and support for `prefers-reduced-motion`
-- White text on the design's `#0078FF` has a contrast of about 4.1:1, below the 4.5:1 required for small text. Buttons and the open FAQ row use `#006FEB` instead.
+- White text on the design's `#0078FF` has a contrast of about 4.1:1, below the 4.5:1 required for small text. Medium buttons and the open FAQ row use `#006FEB` instead. The large buttons keep `#0078FF` because their 24px bold text counts as large text.
 
 ## Design notes
 
@@ -96,7 +87,8 @@ Other notes:
 
 - The design has one testimonial, so the arrow buttons are disabled. The play button is decorative because there is no video.
 - The form has no backend. It validates the fields and shows a message, but sends nothing.
-- The service card icons come from `react-icons` and may differ from the Figma icons.
+- Icons come from the Remix Icon set in `react-icons`, which closely matches the Figma icons.
+- Input borders and placeholder text are darker than in the design, for better contrast.
 - "Blog" and "Career" in the footer have no page to link to. The X, YouTube and Pinterest icons link to each platform's home page because the company's profile addresses are not known.
 
 ## AI usage

@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { FaArrowLeft, FaArrowRight, FaPlay, FaQuoteLeft } from 'react-icons/fa6'
+import { FaArrowLeft, FaArrowRight, FaPlay, FaQuoteRight } from 'react-icons/fa6'
 import Illustration from './Illustration'
 import SectionHeading from './SectionHeading'
 import { testimonials } from '../data/content'
@@ -14,21 +14,21 @@ export default function Testimonials() {
   const move = (step) => setIndex((index + step + items.length) % items.length)
 
   return (
-    <section className="section" aria-labelledby="testimonials-title">
+    <section className="section testimonials" aria-labelledby="testimonials-title">
       <div className="container">
         <SectionHeading id="testimonials-title" title={title} subtitle={subtitle} />
         <figure className="testimonial" aria-live="polite">
           <div className="testimonial__photo">
-            <Illustration name={photo} width={600} height={465} alt={`Portrait of ${name}`} />
+            <Illustration name={photo} width={600} height={463} alt={`Portrait of ${name}`} />
             <span className="testimonial__play" aria-hidden="true">
               <FaPlay />
             </span>
           </div>
           <div className="testimonial__body">
             <figcaption>
-              <Illustration name={avatar} width={72} height={72} alt="" />
+              <Illustration name={avatar} width={80} height={80} alt="" />
               <span>{name}</span>
-              <FaQuoteLeft className="testimonial__mark" aria-hidden="true" />
+              <FaQuoteRight className="testimonial__mark" aria-hidden="true" />
             </figcaption>
             <blockquote>{quote}</blockquote>
           </div>

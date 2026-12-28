@@ -12,9 +12,7 @@ export default function FeatureGrid({ id, title, items }) {
         <ul className="feature-grid">
           {items.map((item) => (
             <li className="feature" key={item.title}>
-              <div className="feature__circle">
-                <Illustration name={item.image} width={96} height={96} alt="" />
-              </div>
+              <Illustration name={item.image} width={190} height={190} alt="" />
               <h3>{item.title}</h3>
               <p>{item.text}</p>
             </li>

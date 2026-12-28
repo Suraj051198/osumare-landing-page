@@ -7,7 +7,7 @@
   border-radius: 32px;
   background: var(--color-primary-strong);
   color: var(--color-white);
-  font: 700 18px / 24px var(--font-heading);
+  font: 600 18px / 24px var(--font-heading);
   text-decoration: none;
   cursor: pointer;
   transition: background-color 0.2s, color 0.2s;
@@ -18,9 +18,14 @@
   background: var(--color-primary-hover);
 }
 
+/* 24px bold counts as large text, so the design blue has enough contrast here. */
 .button--large {
   width: 408px;
   height: 56px;
+  border-color: var(--color-primary);
+  background: var(--color-primary);
+  font-size: 24px;
+  font-weight: 700;
 }
 
 .button--medium {

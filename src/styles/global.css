@@ -76,11 +76,15 @@ main:focus {
   background: var(--color-grey-section);
 }
 
-/* Soft blue and pink glow used behind two sections. */
-.section--glow {
+/* Soft blue and coral glow that spreads past the edges of the section. */
+.section--glow::before {
+  content: '';
+  position: absolute;
+  inset: -140px 0;
+  z-index: -1;
   background:
-    radial-gradient(30% 50% at 0 50%, rgb(0 120 255 / 20%), transparent),
-    radial-gradient(30% 50% at 100% 50%, rgb(255 92 160 / 18%), transparent);
+    radial-gradient(36% 50% at 11% 55%, rgb(0 120 255 / 17%), transparent),
+    radial-gradient(34% 50% at 97% 45%, rgb(255 100 80 / 17%), transparent);
 }
 
 .skip-link {

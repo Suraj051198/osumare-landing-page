@@ -13,14 +13,8 @@
 
 .hero .hero__background {
   position: absolute;
-  inset: 0;
+  inset: auto 0 0;
   max-width: none;
-  height: 100%;
-  object-fit: cover;
-}
-
-.hero__background.illustration--missing {
-  background: #f1f1f1;
 }
 
 .hero__content {
@@ -29,7 +23,8 @@
   display: flex;
   flex-direction: column;
   align-items: center;
-  padding-top: calc(var(--section-space) - 16px);
+  /* 7.25% of the page width lines the house up with the ground in the background image. */
+  padding-block: calc(var(--section-space) - 16px) 7.25vw;
   text-align: center;
 }
 

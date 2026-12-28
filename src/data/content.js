@@ -65,18 +65,22 @@ export const insights = {
   subtitle: 'Insights for Real Estate Marketing Advantage',
   items: [
     {
+      icon: 'trends',
       title: 'Market Trends Analysis',
       text: 'Predictive insights to guide real estate strategies.',
     },
     {
+      icon: 'persona',
       title: 'Targeted Buyer Persona',
       text: 'Understand and connect with your ideal property buyers.',
     },
     {
+      icon: 'competitor',
       title: 'Competitor Insights',
       text: 'Stand out in the property market with informed strategies.',
     },
     {
+      icon: 'visual',
       title: 'Visual Content Appeal',
       text: 'Captivate buyers with appealing visuals and immersive experiences.',
     },

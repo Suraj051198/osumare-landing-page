@@ -1,3 +1,7 @@
+.contact {
+  --subtitle-width: 740px;
+}
+
 .contact__form {
   display: flex;
   flex-direction: column;
@@ -15,7 +19,7 @@
   display: grid;
   grid-template-columns: 1fr 1fr;
   grid-template-rows: repeat(3, auto);
-  gap: 20px 32px;
+  gap: 16px 32px;
   width: 100%;
   margin-bottom: 32px;
 }
@@ -23,7 +27,7 @@
 .field {
   display: flex;
   flex-direction: column;
-  gap: 6px;
+  gap: 12px;
 }
 
 .field--message {
@@ -100,10 +104,10 @@
   }
 }
 
-/* Desktop spacing taken from the section positions in Figma. */
+/* Desktop spacing measured from the Figma design. */
 @media (min-width: 1025px) {
   .contact {
-    margin-top: 95px;
-    padding-block: 143px;
+    margin-top: 160px;
+    padding-block: 145px 132px;
   }
 }

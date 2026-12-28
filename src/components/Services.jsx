@@ -1,32 +1,32 @@
 import {
-  FaBullseye,
-  FaChartLine,
-  FaFilter,
-  FaLaptopCode,
-  FaMagnifyingGlassChart,
-  FaPenNib,
-  FaShareNodes,
-  FaVideo,
-} from 'react-icons/fa6'
+  RiBarChartFill,
+  RiBubbleChartFill,
+  RiCursorFill,
+  RiFilmFill,
+  RiFundsBoxFill,
+  RiGitRepositoryFill,
+  RiPagesFill,
+  RiPsychotherapyFill,
+} from 'react-icons/ri'
 import Button from './Button'
 import SectionHeading from './SectionHeading'
 import { services } from '../data/content'
 import './Services.css'
 
 const icons = {
-  seo: FaMagnifyingGlassChart,
-  ppc: FaBullseye,
-  social: FaShareNodes,
-  content: FaPenNib,
-  web: FaLaptopCode,
-  data: FaChartLine,
-  funnel: FaFilter,
-  video: FaVideo,
+  seo: RiBarChartFill,
+  ppc: RiCursorFill,
+  social: RiBubbleChartFill,
+  content: RiGitRepositoryFill,
+  web: RiPagesFill,
+  data: RiFundsBoxFill,
+  funnel: RiPsychotherapyFill,
+  video: RiFilmFill,
 }
 
 export default function Services() {
   return (
-    <section className="section section--grey" id="services" aria-labelledby="services-title">
+    <section className="section section--grey services" id="services" aria-labelledby="services-title">
       <div className="container">
         <SectionHeading id="services-title" title={services.title} subtitle={services.subtitle} />
         <ul className="services__grid">

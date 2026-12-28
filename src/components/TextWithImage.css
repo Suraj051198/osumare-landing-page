@@ -1,14 +1,18 @@
 .text-with-image {
   display: grid;
-  grid-template-columns: 505fr 695fr;
+  grid-template-columns: 540fr 680fr;
   align-items: center;
-  gap: 80px;
+  gap: 60px;
+}
+
+.text-with-image .illustration {
+  margin-inline: auto;
 }
 
 .text-with-image h3 {
-  font-size: 24px;
+  font-size: var(--h2-size);
   font-weight: 700;
-  line-height: 36px;
+  line-height: var(--h2-line);
 }
 
 .text-with-image p {
@@ -26,14 +30,4 @@
     grid-template-columns: 1fr;
   }
 
-  .text-with-image .illustration {
-    margin-inline: auto;
-  }
-}
-
-@media (max-width: 480px) {
-  .text-with-image h3 {
-    font-size: 20px;
-    line-height: 30px;
-  }
 }

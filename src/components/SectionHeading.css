@@ -1,5 +1,5 @@
 .section-heading {
-  max-width: 900px;
+  max-width: 940px;
   margin: 0 auto var(--heading-space);
   text-align: center;
 }
@@ -15,5 +15,6 @@
 }
 
 .section-heading p {
-  margin-top: 8px;
+  max-width: var(--subtitle-width, none);
+  margin: 16px auto 0;
 }

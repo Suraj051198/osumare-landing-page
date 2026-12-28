@@ -1,3 +1,10 @@
 .property-path {
   padding-bottom: 0;
 }
+
+/* Desktop spacing measured from the Figma design. */
+@media (min-width: 1025px) {
+  .property-path {
+    padding-top: 105px;
+  }
+}

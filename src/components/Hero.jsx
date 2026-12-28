@@ -11,8 +11,8 @@ export default function Hero() {
       <Illustration
         className="hero__background"
         name="hero-background"
-        width={1440}
-        height={1215}
+        width={1435}
+        height={1024}
         alt=""
         eager
       />
@@ -30,7 +30,7 @@ export default function Hero() {
           className="hero__image"
           name="hero-house"
           width={1000}
-          height={803}
+          height={700}
           alt="House with a real estate signboard"
           eager
         />

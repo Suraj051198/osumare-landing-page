@@ -7,7 +7,7 @@ export default function Navbar() {
     <header className="navbar">
       <div className="container navbar__inner">
         <a className="navbar__logo" href="#home" aria-label="Osumare home">
-          <Illustration name="logo" width={180} height={52} alt="" eager />
+          <Illustration name="logo" width={128} height={65} alt="" eager />
         </a>
         <Button href="#contact" size="outline">
           Contact us
